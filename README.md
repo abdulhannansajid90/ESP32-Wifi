@@ -15,7 +15,7 @@ The ESP32 hosts its own Wi-Fi network and serves a styled web page about 6G at `
 
 ## How to Run
 
-1. Open `sketch_dec27a.ino` in the Arduino IDE.
+1. Open `ESP32_6G_WebServer_LED_GPIO2.ino` in the Arduino IDE.
 2. Select your ESP32 board and port, then upload the sketch.
 3. Connect to the ESP32 Wi-Fi network from your phone or laptop.
 4. Open `192.168.4.1` in a browser to view the hosted page.
